@@ -50,8 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // 결과 출력
         resultBox.innerHTML =
-            "계산 결과\n" +
-            "-------------------------\n" +
+            "■ 계산 결과 \n" +
             `수두손실 H (100 m 당): ${H_display} m/100m\n` +
             `압력손실 ΔP (100 m 당): ` +
             `<span class="result-highlight">${deltaP_display} MPa</span>`;
